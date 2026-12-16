@@ -1,0 +1,89 @@
+OOPS IN PYTHON - THEORY NOTES
+
+1. WHAT IS OOPS?
+OOPS stands for Object-Oriented Programming System. It is a programming approach in which a program is organized using classes and objects. It helps structure code, reuse code and represent real-world entities.
+
+The four commonly discussed principles of OOPS are:
+- Encapsulation: combining data and the methods that work on that data inside a class, while controlling access to the data.
+- Inheritance: creating a new class from an existing class so that it can reuse or extend its features.
+- Polymorphism: allowing the same operation or method name to behave differently depending on the object or context.
+- Abstraction: showing essential features while hiding unnecessary implementation details.
+
+2. FUNCTION
+A function is a reusable block of code that performs a task. In Python, a function can be defined independently using def. A function is called by using its name and parentheses.
+
+3. METHOD
+A method is a function associated with a class or an object. It is generally called using an object or class, depending on the method type.
+Example: point.distance_from_origin() calls a method of a Point object.
+
+4. DIFFERENCE BETWEEN FUNCTION AND METHOD
+- A function can be defined independently; a method is associated with a class or object.
+- A function is commonly called by its name; an instance method is commonly called through an object.
+- An instance method receives the instance as its first parameter by convention, usually named self.
+- A method is a function defined within a class namespace. In Python, methods are functions that participate in the class/object method binding behaviour.
+
+5. DO JAVA PROGRAMS HAVE FUNCTIONS?
+In Java, functions are generally defined as methods inside a class or interface. Java does not support ordinary standalone functions in the same way Python does. A Java method belongs to a class or object. The main method is also a method.
+
+6. CLASS
+A class is a blueprint or template used to create objects. It defines the data (attributes) and behaviour (methods) that its objects can have.
+
+7. OBJECT
+An object is an instance of a class. It has its own state, represented by its attributes, and can use the methods defined by its class.
+
+8. DIFFERENCE BETWEEN CLASS AND OBJECT
+- A class is a blueprint; an object is an instance created from that blueprint.
+- A class defines attributes and methods; an object has actual values for its attributes and can use the methods.
+- A class is defined once and can be used to create many objects.
+- Different objects of the same class can hold different data.
+
+9. SELF
+self refers to the current object (instance) inside an instance method. It is used to access that object's attributes and other instance methods.
+self is not a Python keyword. Another valid parameter name can be used, but self is the standard convention.
+When an instance method is called through an object, Python passes that object as the first argument automatically.
+
+10. CONSTRUCTOR - __init__()
+A constructor is commonly described as the special method used to initialize a newly created object. In Python, __init__() initializes the object's attributes after the object has been created.
+It is called automatically when an object is created.
+The first parameter of an instance initializer is conventionally self. Other parameters can be used to receive initial values.
+Default parameter values can be provided so that an object can be created without passing every value.
+
+11. ATTRIBUTES
+Attributes are variables associated with an object or class.
+Instance attributes belong to individual objects and are commonly created using self inside __init__().
+Different objects can have different values for the same instance attribute name.
+
+12. METHODS
+Methods define the behaviour of objects. An instance method receives the current object as its first parameter, conventionally self. It can access and update the object's attributes.
+
+13. THE POINT CLASS CONCEPT
+A Point class can represent a point in a two-dimensional coordinate system.
+- x and y are the coordinates of a point.
+- The constructor initializes the coordinates.
+- distance_from_origin() calculates the distance between the point and (0, 0).
+- distance_between_points() calculates the distance between two point objects.
+- mid_point() calculates the midpoint between two point objects.
+
+The distance between two points (x1, y1) and (x2, y2) is:
+    sqrt((x2 - x1)^2 + (y2 - y1)^2)
+
+The distance of a point (x, y) from the origin is:
+    sqrt(x^2 + y^2)
+
+The midpoint of two points is:
+    ((x1 + x2) / 2, (y1 + y2) / 2)
+
+14. MODULE IMPORT
+A module is a Python file or library that contains reusable code. import is used to make a module available in a program.
+The math module provides mathematical functions. math.sqrt(value) returns the square root of a number.
+
+15. IMPORTANT OOPS TERMS
+- Attribute: data associated with a class or object.
+- Instance: an object created from a class.
+- Constructor/initializer: special method used to initialize an object.
+- Method: function associated with a class or object.
+- self: conventional name for the current instance parameter.
+- Instance method: method that works with an object instance.
+- Object state: the current values of an object's attributes.
+
+END OF OOPS THEORY

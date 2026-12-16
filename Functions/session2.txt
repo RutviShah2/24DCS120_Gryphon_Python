@@ -1,0 +1,119 @@
+FUNCTIONS IN PYTHON - THEORY NOTES
+
+1. FUNCTION
+A function is a reusable block of code that performs a particular task. It helps divide a program into smaller parts and avoids repeating code.
+
+2. DEFINING A FUNCTION
+Use the def keyword, followed by the function name and parentheses. The function body must be indented.
+
+    def greet():
+        print("Hello")
+
+Defining a function creates it. The body runs when the function is called.
+
+3. CALLING A FUNCTION
+A function is called by writing its name followed by parentheses.
+
+    greet()
+
+4. PARAMETERS AND ARGUMENTS
+Parameters are the names written in the function definition. They receive values.
+Arguments are the actual values supplied when the function is called.
+
+    def display(a, b):
+        print(a, b)
+
+    display(10, 20)
+
+Here, a and b are parameters; 10 and 20 are arguments.
+
+5. NUMBER OF ARGUMENTS AND PARAMETERS
+For a function with required parameters, the call must supply the required number of arguments when using positional calling. Missing or extra arguments generally cause a TypeError.
+There are exceptions: default parameters can be omitted, *args accepts a variable number of positional arguments, and **kwargs accepts a variable number of keyword arguments.
+
+6. POSITIONAL ARGUMENTS
+Values are assigned to parameters according to their order.
+
+    def display(a, b):
+        print("a =", a)
+        print("b =", b)
+
+    display(10, 20)
+
+The first value goes to a and the second goes to b. Order matters.
+
+7. DEFAULT PARAMETERS
+A default parameter has a value in the function definition. If its argument is omitted, the default value is used.
+
+    def add(a, b=0):
+        print(a + b)
+
+    add(10)
+
+Here b uses its default value 0. Required parameters should be written before parameters with default values.
+
+8. KEYWORD ARGUMENTS
+Keyword arguments are passed using the parameter name and its value. They can be supplied in a different order because Python matches them by name.
+
+    def display(a, b, c):
+        print(a, b, c)
+
+    display(1, 2, 3)
+    display(b=1, c=2, a=3)
+
+9. *args - VARIABLE POSITIONAL ARGUMENTS
+*args allows a function to receive any number of positional arguments. Inside the function, args is a tuple.
+
+    def add(*args):
+        total = 0
+        for n in args:
+            total = total + n
+        print(total)
+
+    add(1, 2)
+    add(1, 2, 3)
+    add(1, 2, 3, 4)
+
+The name args is a convention; the * symbol collects extra positional arguments into a tuple.
+
+10. **kwargs - VARIABLE KEYWORD ARGUMENTS
+**kwargs allows a function to receive any number of keyword arguments. Inside the function, kwargs is a dictionary.
+
+    def display(**kwargs):
+        print(kwargs)
+
+    display(b=2, c=3, a=1)
+
+The name kwargs is a convention; the ** symbol collects named arguments into a dictionary.
+
+11. RETURN STATEMENT
+return sends a value from a function back to the place where it was called. The returned value can be stored or used in an expression.
+print() displays a value; return gives a value back to the caller. A function without an explicit return statement returns None automatically. return also ends the function's execution.
+
+12. LOCAL SCOPE
+A local variable is created inside a function and can normally be accessed only inside that function.
+
+13. GLOBAL SCOPE
+A global variable is defined outside functions. It can be read inside functions and accessed elsewhere in the module.
+
+14. GLOBAL KEYWORD
+Use global inside a function when assigning a new value to a global variable. Without global, an assignment creates a local variable.
+
+15. FUNCTION OVERLOADING
+Traditional function overloading means defining multiple functions with the same name but different parameter lists. It is not directly supported in Python. If the same function name is defined again, the later definition replaces the earlier binding. Default parameters, *args and **kwargs can provide flexible alternatives.
+
+QUICK SUMMARY
+- def defines a function.
+- Calling a function runs it.
+- Parameters appear in the definition; arguments are passed in the call.
+- Positional arguments are matched by order.
+- Default arguments use a preset value when omitted.
+- Keyword arguments are matched by parameter name.
+- *args collects extra positional arguments into a tuple.
+- **kwargs collects extra keyword arguments into a dictionary.
+- return sends a value back.
+- Local variables belong to a function; global variables are defined outside functions.
+- global allows assignment to a global variable inside a function.
+- Traditional function overloading is not directly supported in Python.
+
+END OF FUNCTIONS THEORY
