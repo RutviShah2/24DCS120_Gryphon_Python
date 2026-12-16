@@ -1,0 +1,13 @@
+Exceptions in Python
+
+1. ZeroDivisionError - When denominator is 0
+2. IndexError - The value at that index does not exist or index is invalid
+3. KeyError - Key of dictionary is invalid
+4. FileNotFoundError - Opening a file that does not exist
+6. ValueError - The value inside datatype is wrong 
+               example int("hello")
+               int excepts string but the value hello cannot be converted to int
+7. TypeError - Type is wrong
+               example int([1,2,3]) 
+               int does not excepts lists
+
