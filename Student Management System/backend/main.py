@@ -17,7 +17,6 @@ def get_all_students():
     cursor = connection.cursor()
     cursor.execute('SELECT * FROM students')
     rows=cursor.fetchall()
-    print(rows) 
 
     #converting data to JSON
 
@@ -28,5 +27,17 @@ def get_all_students():
             'name':row[1],
             'course':row[2]
         })
+    cursor.close()
     return result
 
+#get single student
+@app.get('/students/{id}')
+def get_single_student(id:int):
+    cursor=connection.cursor()
+    cursor.execute('SELECT * FROM students WHERE id=%s',(id,))
+    row=cursor.fetchone()
+    return {
+        'id':row[0],
+        'name':row[1],
+        'course':row[2]
+    }
