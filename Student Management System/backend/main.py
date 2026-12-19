@@ -1,8 +1,17 @@
 from fastapi import FastAPI,HTTPException
 import psycopg2 
 from pydantic import BaseModel
+from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI()
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=False,       # Required for cookies/Authorization headers
+    allow_methods=["*"],          # Allows all HTTP methods (GET, POST, PUT, DELETE, etc.)
+    allow_headers=["*"],          # Allows all headers
+)
 
 connection = psycopg2.connect(
     host='localhost',
